@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you refer to this work, please cite it as below."
+title: "Magma: Training mixture-of-experts models on 16 GB consumer GPUs: design outline, measured results and open problems"
+authors:
+  - name: "AI Lab (ailab-kr)"
+    website: "https://github.com/ailab-kr"
+version: "2026.12.31"
+date-released: "2026-12-31"
+url: "https://github.com/ailab-kr/magma-overview"
+license: CC-BY-4.0
+keywords:
+  - "mixture of experts"
+  - "LoRA"
+  - "consumer GPU"
+  - "fine-tuning"
+  - "reproducibility"
