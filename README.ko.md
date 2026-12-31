@@ -17,15 +17,12 @@ Magma는 두 가지를 묻습니다.
 
 ## 설계
 
-```mermaid
-flowchart LR
-    D([업무 자료]) --> T[학습 실행]
-    B([공개 모델<br/>4비트, 고정]) --> T
-    T --> C{동일성<br/>검사}
-    C -- 다름 --> X[변경 폐기]
-    C -- 같음 --> A([LoRA 어댑터])
-    A --> E[WISDOM<br/>독립 시험]
-```
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/design-ko-dark.svg">
+    <img src="assets/design-ko-light.svg" alt="업무 자료와 고정된 4비트 공개 모델로 학습을 실행합니다. 동일성 검사에서 대조 실행과 다르면 변경을 폐기하고, 같으면 LoRA 어댑터를 WISDOM이 독립적으로 시험합니다." width="100%">
+  </picture>
+</p>
 
 | 원칙 | 의미 |
 |---|---|

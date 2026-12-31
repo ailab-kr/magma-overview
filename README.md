@@ -17,15 +17,12 @@ Magma asks two questions:
 
 ## Design
 
-```mermaid
-flowchart LR
-    D([Task data]) --> T[Training run]
-    B([Open model<br/>4-bit, frozen]) --> T
-    T --> C{Equivalence<br/>checks}
-    C -- differs --> X[Reject the change]
-    C -- matches --> A([LoRA adapter])
-    A --> E[WISDOM<br/>independent test]
-```
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/design-en-dark.svg">
+    <img src="assets/design-en-light.svg" alt="Task data and a frozen 4-bit open model enter a training run. Equivalence checks compare it with a control. If it differs the change is rejected. If it matches, the LoRA adapter goes to an independent WISDOM test." width="100%">
+  </picture>
+</p>
 
 | Principle | What it means |
 |---|---|
